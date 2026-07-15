@@ -9,7 +9,7 @@ Download Himawari satellite imagery and set it as desktop wallpaper.
 uv run python main.py
 
 # Higher resolution
-uv run python main.py --area japan --level 8 --set
+uv run python main.py --area japan --level 4 --set
 
 # Full Earth disk
 uv run python main.py --area full --level 8 -o disk.png
